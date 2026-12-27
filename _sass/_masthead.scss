@@ -30,6 +30,9 @@
       z-index: 10;
     }
 
+    display: flex;
+    align-items: center;
+
     a {
       text-decoration: none;
     }
@@ -54,5 +57,43 @@
   &--lg {
     padding-right: 3em;
     font-weight: 700;
+  }
+}
+
+.masthead__menu {
+  flex: 1;
+  min-width: 0;
+}
+
+.theme-toggle {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-left: 0.75rem;
+  padding: 0;
+  color: $text-color;
+  font-size: 1.1rem;
+  line-height: 1;
+  background: transparent;
+  border: 1px solid $border-color;
+  border-radius: $border-radius;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $primary-color;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $primary-color;
+    outline-offset: 2px;
+  }
+
+  /* show the icon of the theme that a click switches to */
+  .fa-sun {
+    display: none;
+  }
+
+  .no-js & {
+    display: none;
   }
 }
