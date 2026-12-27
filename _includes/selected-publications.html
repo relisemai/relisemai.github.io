@@ -1,0 +1,12 @@
+{% include base_path %}
+<ul class="pubs">
+{% for item in page.selected_publications %}
+  {% assign pub = site.publications | where: "permalink", item.permalink | first %}
+  {% if pub %}
+  <li>
+    <a class="pubs__title" href="{{ base_path }}{{ pub.url }}">{{ pub.title }}</a>
+    <span class="pubs__venue">{{ item.venue }}{% if item.note %}. <strong>{{ item.note }}</strong>{% endif %}</span>
+  </li>
+  {% endif %}
+{% endfor %}
+</ul>

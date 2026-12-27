@@ -1,18 +1,20 @@
+---
 layout: archive
 title: "CV"
-permalink: /files/REM_CV.pdf
+permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
+  - /_pages/cv/
 ---
 
-{% include base_path %}
+[Download my CV (PDF)](/files/REM_CV.pdf)
 
-<embed src="{{ site.baseurl }}/files/REM_CV.pdf" width="600" height="700" type='application/pdf'>
+<embed src="/files/REM_CV.pdf" width="100%" height="900" type="application/pdf">
 
-<!---Please click <a href="https://relisemai.github.io/files/REM_CV.pdf" target="_blank">here</a> to view my current CV.-->
+{% comment %}
+Earlier text version of the CV. It is kept here for reference and is not published.
 
-<!---
 layout: archive
 title: "CV"
 permalink: /cv/
@@ -160,4 +162,5 @@ Hobbies
 * Writing
 * Baking
 * Crochet
-* Horseback riding-->
+* Horseback riding
+{% endcomment %}

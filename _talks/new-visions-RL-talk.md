@@ -1,10 +1,11 @@
 ---
-title: "Introduction to reinforcement learning	"
+title: "Introduction to reinforcement learning"
 collection: talks
 type: "Guest lecture"
-permalink: /talks/new-visions-ip-talks
+permalink: /talks/new-visions-RL-talk
 venue: "New Visions STEM, Questar III BOCES"
-date: 2023-10-11, 2023-02-01
+date: 2023-10-11
+date_text: "October 11, 2023 and February 1, 2023"
 location: "Troy, NY"
 ---
 

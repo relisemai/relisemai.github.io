@@ -1,0 +1,24 @@
+<figure class="levels">
+  <svg class="levels__road" viewBox="0 -24 1080 250" role="img" aria-label="A car follows a road past an exit, then changes lanes to avoid an obstacle. Point 1 marks the exit, point 2 the start of the lane change, and point 3 the car as it steers.">
+    <path class="road" d="M-10 140 H40 C170 140 220 170 330 260"/>
+    <rect class="road-bed" x="-10" y="50" width="1100" height="120"/>
+    <path class="lane" d="M0 110 H1080"/>
+    <path class="route route--other" d="M40 140 C170 140 220 170 330 260"/>
+    <path class="route" d="M0 140 H690 C810 140 810 80 950 80 H1080"/>
+    <rect class="obstacle" x="985" y="122" width="36" height="36" rx="3"/>
+    <g transform="translate(815 110) rotate(-25)">
+      <rect class="car" x="-34" y="-17" width="68" height="34" rx="9"/>
+      <rect class="car-glass" x="4" y="-12" width="13" height="24" rx="3"/>
+    </g>
+    <g class="leader"><path d="M130 24 V140"/><path d="M690 24 V140"/><path d="M815 24 V88"/></g>
+    <g class="dot"><circle cx="130" cy="140" r="6"/><circle cx="690" cy="140" r="6"/></g>
+    <g class="marker"><circle cx="130" cy="10" r="18"/><text x="130" y="17">1</text></g>
+    <g class="marker"><circle cx="690" cy="10" r="18"/><text x="690" y="17">2</text></g>
+    <g class="marker"><circle cx="815" cy="10" r="18"/><text x="815" y="17">3</text></g>
+  </svg>
+  <ol class="levels__list">
+    <li><h3>Strategy</h3><p>Choosing a route, or a method of addressing a problem.</p></li>
+    <li><h3>Tactics</h3><p>Deciding when to turn and look at a ball, or when to change lanes to avoid an obstacle. I capture these choices with behavioral modeling.</p></li>
+    <li><h3>Action</h3><p>Setting the steering angle needed to change lanes. I capture actions as they happen with dynamical-system modeling.</p></li>
+  </ol>
+</figure>
