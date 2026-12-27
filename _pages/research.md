@@ -8,6 +8,11 @@ author_profile: true
 
 I study how humans and autonomous systems work together, and how we can build autonomous systems that are better teammates. I treat the human as a component of the engineering system: not a disturbance to reject, but a teammate whose perception and decisions can be modeled, predicted, and used. My work combines control theory, system identification, and stochastic modeling with cognitive science, and I test it in shared-autonomy driving studies with human participants.
 
+<figure>
+  <img src="/images/research-shared-autonomy.png" alt="Three control loops. In manual control, a human perceives the plant state and acts on the plant. In autonomous control, a computer does the same. In shared autonomy, the human and the computer observe each other, and their control inputs are blended into one team input to the plant. An arrow asks how the human's perception and action change between the first case and the third.">
+  <figcaption>My work examines how human behavior changes in reaction to working with an autonomous teammate.</figcaption>
+</figure>
+
 A person working with an autonomous system makes decisions at three levels: the _strategy_ they choose, the _tactical behavior_ that carries it out, and the _moment-to-moment actions_ they are taking right now. My research starts with action, where a model of the human can be tested directly against data, and builds upward.
 
 How does a person act, and what changes when autonomy joins in?
