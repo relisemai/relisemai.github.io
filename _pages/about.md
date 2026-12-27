@@ -1,18 +1,99 @@
 ---
+layout: home
 permalink: /
-title: "About me"
-author_profile: true
-redirect_from: 
+title: "Human-autonomy teaming"
+description: "Rene Mai is a postdoctoral research fellow in Robotics at the University of Michigan who studies how humans should work together with autonomous systems."
+department: "Robotics Department"
+question: "How should humans work together with autonomous systems?"
+lead: "I develop data-driven and control-theoretic frameworks that let people, robots, and artificial intelligence agents collaborate in real time, so that the team exceeds what either could do alone."
+selected_publications:
+  - permalink: /publication/2025-IAV-Control-Blending
+    venue: "IFAC Symposium on Intelligent Autonomous Vehicles, 2025"
+  - permalink: /publication/2024-06-07-analysis-of-human-steering-2024-CPHS
+    venue: "IFAC Workshop on Cyber-Physical Human Systems, 2024"
+  - permalink: /publication/2024-06-06-generalized-two-point-model
+    venue: "ASME Letters in Dynamic Systems and Control, 2024"
+    note: "Finalist, Best Student Research Award"
+  - permalink: /publication/2023-05-31-human-as-advisor-in-the-loop-for-autonomous-lane-keeping
+    venue: "American Control Conference, 2023"
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a postdoctoral research fellow at the University of Michigan Ann Arbor in the Robotics Department. My research focuses, in short, on how humans work together with the autonomous systems we build, and how we can build future autonomous systems as better teammates for humans. I received my PhD in Mechanical Engineering from Rensselaer Polytechnic Institute in May 2026.
+<section class="home__section home__section--wide" markdown="1">
+## Research
 
-Research Interests
-======
-My work answers the central question of _how should humans work together with autonomous systems?_ I focus on developing data-driven and control-theoretic frameworks for real-time collaboration between humans and robots and artificial intelligence agents to exceed both human and autonomous systems’ capabilities, while promoting team interdependence, situational awareness, and trust. This work specifically focuses on how humans perceive the world and themselves, and how those perceptions are turned into actions. In this framework, human decisions are described at three levels: (1) high-level strategy, such as choosing a route or method of addressing a problem; (2) behavioral modeling at the tactical level, which includes more granular decisions like when to turn and look at a ball or when to change lanes to avoid an obstacle; and (3) dynamical-system modeling for actions currently being enacted, such as the steering angle needed to change lanes. Classical data science and modern artificial intelligence methods such as control theory, system identification, and stochastic modeling are used to capture these layered sets of behavior.
+I study how humans perceive the world and themselves, and how those perceptions turn into actions. In my framework, human decisions happen at three levels. I use control theory, system identification, stochastic modeling, and modern artificial intelligence methods to capture all three, and to build teams with interdependence, situational awareness, and trust.
 
-Technical and Professional Background
-======
-While my research focuses on the most efficient methods for teams to accomplish joint goals, my professional path has been less direct. I hold an undergraduate degree in Physics from Texas A&M University and a juris doctor from the University of Texas at Austin School of Law. Before obtaining my PhD in Mechanical Engineering from Rensselaer Polytechnic Institute, I practiced as a patent litigation attorney at Weil, Gotshal & Manges LLP and Pillsbury Winthrop Shaw Pittman LLP. My work analyzing complex technologies, from solar cells to the Internet and cellular standards, led me to discover my love of research and leave her legal career to pursue a PhD and, eventually, a career as a professor. 
+{% include research-levels.html %}
+
+[More about my research](/research/)
+{: .home__more}
+</section>
+
+<section class="home__section" markdown="1">
+## Where I apply it
+
+<div markdown="1">
+### Shared-autonomy vehicles
+
+My doctoral work modeled how drivers steer when an autonomous controller shares the wheel. My [generalized two-point model](/publication/2024-06-06-generalized-two-point-model) reduced modeling error by 85% in replicating specific human steering behavior, and it lets a vehicle use the driver's steering to interpret ambiguous lane markings.
+
+### Multi-robot construction in space
+
+At Michigan, I study how humans team with multiple robots for space manufacturing and construction, including the repair and health monitoring of lunar landing pads.
+
+### Sensing and control for machines
+
+I collaborate on sensor fusion that detects faults in subsurface planetary drilling, and on [acoustic sensing for closed-loop control](/publication/2025-SFF-WAAM-Acoustic) in wire arc additive manufacturing.
+</div>
+</section>
+
+<section class="home__section" markdown="1">
+## Selected publications
+
+<div markdown="1">
+{% include selected-publications.html %}
+
+[All publications](/publications/)
+</div>
+</section>
+
+<section class="home__section" markdown="1">
+## Teaching and mentoring
+
+<div markdown="1">
+At Rensselaer, I was a graduate teaching assistant for Mechatronics, where students rated me 4.81/5 (Spring 2024) and 4.50/5 (Fall 2023), and for Modeling & Control of Dynamic Systems (4.26/5, Fall 2022). I revised the Mechatronics magnetic levitation project to follow the engineering design process, so that students solve the problem themselves rather than follow explicit directions.
+
+I have mentored 17 undergraduate, master's, and PhD students. Former mentees are now engineers at NASA and General Motors, and PhD students at Rensselaer.
+
+[Courses and guest lectures](/teaching/)
+</div>
+</section>
+
+<section class="home__section" markdown="1">
+## Background
+
+<div markdown="1">
+My research focuses on the most efficient methods for teams to accomplish joint goals. My professional path has been less direct. I practiced as a patent litigation attorney at Weil, Gotshal & Manges LLP and Pillsbury Winthrop Shaw Pittman LLP. Analyzing complex technologies, from solar cells to the Internet and cellular standards, led me to discover my love of research and leave my legal career to pursue a PhD and, eventually, a career as a professor. During my PhD, I also worked on spacecraft navigation at Draper and on large language models at NASA Ames Research Center.
+
+<dl class="facts">
+  <dt>2026</dt><dd>PhD, Mechanical Engineering, Rensselaer Polytechnic Institute</dd>
+  <dt>2025</dt><dd>MEng, Aeronautical Engineering, Rensselaer Polytechnic Institute</dd>
+  <dt>2013</dt><dd>JD, University of Texas at Austin School of Law</dd>
+  <dt>2010</dt><dd>BA, Physics, Texas A&amp;M University</dd>
+</dl>
+</div>
+</section>
+
+<section class="home__section" markdown="1">
+## Honors and fellowships
+
+<dl class="facts">
+  <dt>2026</dt><dd>Schmidt Science Fellowship Finalist</dd>
+  <dt>2024–2026</dt><dd>Link Foundation Modeling, Simulation &amp; Training Fellowship</dd>
+  <dt>2024</dt><dd>National Science Foundation Cyber-Physical Human Systems Fellow</dd>
+  <dt>2024</dt><dd>Carnegie Mellon University Rising Stars in Mechanical Engineering</dd>
+</dl>
+</section>

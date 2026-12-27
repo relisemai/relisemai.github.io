@@ -1,0 +1,30 @@
+---
+layout: default
+---
+
+{% include base_path %}
+{% assign author = site.author %}
+
+<div id="main" role="main" class="home">
+
+  <header class="home__intro">
+    <img class="home__photo" src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" alt="Portrait of {{ author.name }}">
+    <div class="home__who">
+      <h1 class="home__name">{{ author.name }}</h1>
+      <p class="home__role">{{ author.bio }}<br>{{ page.department }}, {{ author.employer }}</p>
+    </div>
+    <div class="home__pitch">
+      <p class="home__question">{{ page.question }}</p>
+      <p class="home__lead">{{ page.lead }}</p>
+      <ul class="home__links">
+        <li><a class="home__cv" href="{{ base_path }}/files/REM_CV.pdf">CV (PDF)</a></li>
+        <li><a href="mailto:{{ author.email }}">{{ author.email }}</a></li>
+        <li><a href="{{ author.googlescholar }}">Google Scholar</a></li>
+        <li><a href="https://www.linkedin.com/in/{{ author.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </div>
+  </header>
+
+  {{ content }}
+
+</div>

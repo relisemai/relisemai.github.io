@@ -8,4 +8,4 @@ date: 2022-08-03
 location: "Aberdeen, MD, USA"
 ---
 
-Presented the human-as-advisor approach to shared autonomy, which uses human-suggested control actions to infer system state information via a human stering model.
+Presented the human-as-advisor approach to shared autonomy, which uses human-suggested control actions to infer system state information via a human steering model.

@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Rene E Mai"
 title_separator          : "-"
 name                     : &name "Rene E Mai"
-description              : &description "Postdoctoral Research Scholar at the University of Michigan Robotics Department; PhD in Mechanical Engineering from Rensselaer Polytechnic Institute"
+description              : &description "Postdoctoral Research Fellow at the University of Michigan Robotics Department; PhD in Mechanical Engineering from Rensselaer Polytechnic Institute"
 url                      : https://relisemai.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "relisemai.github.io"
@@ -21,12 +21,12 @@ repository               : "relisemai.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Lightsaber!.jpg"
+  avatar           : "rene-mai-headshot.jpg"
   name             : "Rene Mai"
   pronouns         : "she/her"# example: "she/her"  
-  bio              : "Postdoctoral Research Scholar"
+  bio              : "Postdoctoral Research Fellow"
   location         : "Ann Arbor, MI"
-  employer         : "University of Michigan Ann Arbor"
+  employer         : "University of Michigan"
   uri              : # URL
   email            : "renemai@umich.edu" 
 
@@ -155,6 +155,7 @@ exclude:
   - .jekyll-assets-cache
   - .sass-cache
   - CHANGELOG
+  - CONTRIBUTING.md
   - Capfile
   - Gemfile
   - Gruntfile.js
@@ -167,10 +168,46 @@ exclude:
   - config
   - gulpfile.js
   - log
+  - markdown_generator
   - node_modules
   - package.json
+  # Talk map: still holds the template's sample locations. To use it, run talkmap.py,
+  # remove the next four lines, and set talkmap_link to true.
+  - _pages/talkmap.html
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
   - tmp
   - vendor
+  # Template samples. Once these files are deleted, these lines can go too.
+  - _pages/archive-layout-with-content.md
+  - _pages/collection-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/page-archive.html
+  - _pages/portfolio.html
+  - _pages/terms.md
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - images/3953273590_704e3899d5_m.jpg
+  - images/500x300.png
+  - images/bio-photo-2.jpg
+  - images/bio-photo.jpg
+  - images/editing-talk.png
+  - images/foo-bar-identity-th.jpg
+  - images/foo-bar-identity.jpg
+  - images/image-alignment-1200x4002.jpg
+  - images/image-alignment-150x150.jpg
+  - images/image-alignment-300x200.jpg
+  - images/image-alignment-580x300.jpg
+  - images/paragraph-indent.png
+  - images/paragraph-no-indent.png
+  - images/profile.png
+  - images/site-logo.png
 keep_files:
   - .git
   - .svn
@@ -204,9 +241,6 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
     output: true
     permalink: /:collection/:path/
   talks:
@@ -252,15 +286,6 @@ defaults:
       author_profile: true
       share: true
       comments: true
-  # _portfolio
-  - scope:
-      path: ""
-      type: portfolio
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comment: true
   # _talks
   - scope:
       path: ""
