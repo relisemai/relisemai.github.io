@@ -66,7 +66,7 @@ I collaborate on sensor fusion that detects faults in subsurface planetary drill
 <div markdown="1">
 At Rensselaer, I was a graduate teaching assistant for Mechatronics, where students rated me 4.81/5 (Spring 2024) and 4.50/5 (Fall 2023), and for Modeling & Control of Dynamic Systems (4.26/5, Fall 2022). I revised the Mechatronics magnetic levitation project to follow the engineering design process, so that students solve the problem themselves rather than follow explicit directions.
 
-I have mentored 17 undergraduate, master's, and PhD students. Former mentees are now engineers at NASA and General Motors, and PhD students at Rensselaer.
+I have mentored 16 undergraduate, master's, and PhD students. Former mentees are now engineers at NASA and General Motors, and PhD students at Rensselaer.
 
 I am prepared to teach controls, dynamics, robotics, and mechatronics, and I will develop new courses on human-autonomy teaming, state estimation, and engineering ethics.
 
