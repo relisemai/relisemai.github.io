@@ -68,7 +68,9 @@ At Rensselaer, I was a graduate teaching assistant for Mechatronics, where stude
 
 I have mentored 17 undergraduate, master's, and PhD students. Former mentees are now engineers at NASA and General Motors, and PhD students at Rensselaer.
 
-[Courses and guest lectures](/teaching/)
+I am prepared to teach controls, dynamics, robotics, and mechatronics, and I will develop new courses on human-autonomy teaming, state estimation, and engineering ethics.
+
+[Future courses, teaching experience, and guest lectures](/teaching/)
 </div>
 </section>
 
