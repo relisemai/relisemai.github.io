@@ -54,6 +54,14 @@ I collaborate on sensor fusion that detects faults in subsurface planetary drill
 ## Selected publications
 
 <div markdown="1">
+{% assign featured = site.publications | where: "permalink", "/publication/2026-IFAC-shared-autonomy-driver-behavior" | first %}
+<div style="margin-bottom: 1.75rem; padding: 1.25rem 1.5rem; background: #edf2f7; border-radius: 4px">
+  <p style="margin-bottom: 0.25rem">Featured paper, 2026 IFAC World Congress</p>
+  <h3 style="margin: 0 0 0.6rem; font-size: 1.3rem; line-height: 1.3"><a href="{{ featured.url }}">{{ featured.title }}</a></h3>
+  <p>Drivers change how they steer as an autonomous controller takes on more of the work. We studied 11 drivers at four levels of autonomous input and found that their behavior depends systematically on the autonomy level. Our generalized two-point model captures that change.</p>
+  <p style="margin-bottom: 0"><a href="{{ featured.paperurl }}">Read the preprint (PDF)</a></p>
+</div>
+
 {% include selected-publications.html %}
 
 [All publications](/publications/)
