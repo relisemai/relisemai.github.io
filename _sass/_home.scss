@@ -92,10 +92,10 @@
   margin-bottom: 1rem;
   color: $primary-color;
   font-family: $header-font-family;
-  font-size: 1.9rem;
+  font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.15;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.05em;
   text-wrap: balance;
 
   @include breakpoint($medium) {
