@@ -91,7 +91,7 @@ My research focuses on the most efficient methods for teams to accomplish joint 
 ## Selected Honors and fellowships
 
 <dl class="facts">
-  <dt>2026</dt><dd>NextProf Nexus</dl>dd>
+  <dt>2026</dt><dd>NextProf Nexus</dd>
   <dt>2026</dt><dd>Schmidt Science Fellowship Finalist</dd>
   <dt>2025</dt><dd>WiscProf: Future Faculty in Engineering Workshop</dd>
   <dt>2024–2026</dt><dd>Link Foundation Modeling, Simulation &amp; Training Fellowship</dd>
