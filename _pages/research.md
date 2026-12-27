@@ -33,3 +33,15 @@ Strategy is the choice of route, or of the method used to address a problem. It 
 Sensing and control beyond the vehicle
 ======
 The same estimation and control tools apply wherever an autonomous system must act on imperfect information. With collaborators, I have worked on [using acoustic signals to estimate torch-to-bead distance and close the control loop]({{ base_path }}/publication/2025-SFF-WAAM-Acoustic) in wire arc additive manufacturing, and on sensor fusion for detecting faults and anomalies in autonomous drilling for planetary exploration.
+
+Future Directions
+======
+My future work will study human-autonomy teams in complex dynamical systems where failures cost lives, yet autonomous system design and training cannot anticipate every scenario. These are the settings where human expertise and intuition are essential to the team.
+
+**Driving at the edge of performance.** Standard driver models assume conditions that do not hold when a car is drifting, racing, or exploring off-road, or when a crewed or teleoperated vehicle is crossing the Moon or Mars. In these scenarios, slip angles are nonzero, traction and gravity vary, and data is sparse, expensive, or dangerous to obtain. I will use driving simulators to learn how humans experience, react to, and work with shared autonomous controllers in these conditions, then build controllers that work with the human at the limits of vehicle performance and demonstrate them on real vehicles.
+
+**Assistive devices that understand intent.** I will extend my models of human dynamical behavior beyond the vehicle, to devices such as walking aids. These devices will combine multi-modal intent detection with models of the task, such as walking over uneven ground or down a ramp, so that they can assist the person, monitor how the task is going, and correct their own actions.
+
+**Teammates that learn from human expertise.** In unstructured, highly uncertain environments, human-robot teams often currently perform worse than either partner alone. My lab will build autonomous teammates that learn from human tactical and strategic decisions in settings such as healthcare and space exploration. We will also develop nonverbal methods for human-autonomy communication, so that teammates can share information quickly even where speech is impossible, and so that the autonomous partner can recognize when a person is under high stress and needs more help.
+
+**Provable safety and compliance.** Before my PhD, I practiced law, including statutory and regulatory analysis for complex technologies. My lab will combine that background with control theory to develop provable methods that enforce safety regulations and policy directly on autonomous systems. This is especially urgent in manufacturing, where people regularly work beside robots capable of causing serious injury. The goal is to address societal impact, regulation, and policy within the research, rather than after deployment.
